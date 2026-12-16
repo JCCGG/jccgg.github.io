@@ -72,6 +72,8 @@
 - 实例化：碎石、珊瑚、海绵、海带、鱼群、水母、气泡、八推进器的叶轮与尾焰。
 - 性能：鱼群循环复用临时对象、HUD 变更去重与启动预热、移除 HUD 上的 backdrop-filter / transition；1440×900 稳定 120 fps，约 280–300 draw calls、29.4 万三角面。
 
+![150 米以下的无光深渊：只剩艇灯](abyss.jpg)
+
 ![手机](screenshot-mobile.jpg)
 
 ## 说明
